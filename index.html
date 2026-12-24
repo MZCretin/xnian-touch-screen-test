@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Touch Screen Test</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Touch Screen Test</h1>
+        <p>
+          Draw on a 15 or 60-zone grid to check for touchscreen dead zones. See
+          coverage, revisit missed areas and test how many fingers your screen
+          tracks at once.
+        </p>
+        <a
+          href="https://xnian.app/tests/touch-screen-test/?utm_source=github&utm_medium=referral&utm_campaign=touch_screen_test"
+          >Try the live online demo</a
+        >
+      </header>
+      <section
+        class="tool touch"
+        data-touch
+        data-ui='{"label":"Touch screen test","drawHint":"Draw here with one or more fingers.","touchesNow":"Touches now","mostAtOnce":"Most at once","touchPoints":"Touch points reported","zonesReached":"Zones reached","grid":"Grid","report":"Coverage report","missed":"Untested","retest":"Tap the unmarked cells again. A gap alone does not confirm a dead zone.","clear":"Clear","fullscreen":"Fullscreen","intro":"The board is split into {count} zones. Each zone lights up when a finger passes through it.","enableJavaScript":"Enable JavaScript to run the touch screen test.","drawingFinger":"Drawing with a finger. Lift every finger to see the trails stay in place.","drawingStylus":"Drawing with a stylus. Lift every finger to see the trails stay in place.","drawingMouse":"Drawing with the mouse. Lift every finger to see the trails stay in place.","cleared":"Cleared. Draw again to check another area.","exitFullscreen":"Exit fullscreen","fullscreenUnavailable":"Fullscreen is not available right now. You can still test in this view.","pointsReported":{"one":"{n} point","other":"{n} points"},"none":"None"}'
+        aria-label="Touch screen test"
+        data-astro-cid-pkrcapzm
+      >
+        <div class="board" data-board data-astro-cid-pkrcapzm>
+          <canvas data-canvas data-astro-cid-pkrcapzm></canvas>
+          <p class="stage-hint overlay" data-hint data-astro-cid-pkrcapzm>
+            Draw here with one or more fingers.
+          </p>
+        </div>
+        <div class="tool-body" data-astro-cid-pkrcapzm>
+          <dl class="stats" data-astro-cid-pkrcapzm>
+            <div data-astro-cid-pkrcapzm>
+              <dt data-astro-cid-pkrcapzm>Touches now</dt>
+              <dd data-k="now" data-astro-cid-pkrcapzm>0</dd>
+            </div>
+            <div data-astro-cid-pkrcapzm>
+              <dt data-astro-cid-pkrcapzm>Most at once</dt>
+              <dd data-k="max" data-astro-cid-pkrcapzm>0</dd>
+            </div>
+            <div data-astro-cid-pkrcapzm>
+              <dt data-astro-cid-pkrcapzm>Touch points reported</dt>
+              <dd data-k="supported" data-astro-cid-pkrcapzm>–</dd>
+            </div>
+            <div data-astro-cid-pkrcapzm>
+              <dt data-astro-cid-pkrcapzm>Zones reached</dt>
+              <dd data-k="zones" data-astro-cid-pkrcapzm>0 / 15</dd>
+            </div>
+          </dl>
+          <div class="tool-row" data-astro-cid-pkrcapzm>
+            <label class="grid-choice" data-astro-cid-pkrcapzm
+              >Grid<select data-grid dir="ltr" data-astro-cid-pkrcapzm>
+                <option value="1" data-astro-cid-pkrcapzm>5 × 3</option>
+                <option value="2" data-astro-cid-pkrcapzm>10 × 6</option>
+              </select></label
+            ><button
+              type="button"
+              class="button secondary"
+              data-clear
+              data-astro-cid-pkrcapzm
+            >
+              Clear</button
+            ><button
+              type="button"
+              class="button secondary"
+              data-fullscreen
+              disabled
+              data-astro-cid-pkrcapzm
+            >
+              Fullscreen
+            </button>
+          </div>
+          <details class="report" data-astro-cid-pkrcapzm>
+            <summary data-astro-cid-pkrcapzm>
+              Coverage report <bdi data-percent data-astro-cid-pkrcapzm>0%</bdi>
+            </summary>
+            <div class="result" data-astro-cid-pkrcapzm>
+              <div
+                class="map"
+                data-map
+                dir="ltr"
+                aria-hidden="true"
+                data-astro-cid-pkrcapzm
+              ></div>
+              <div data-astro-cid-pkrcapzm>
+                <strong data-astro-cid-pkrcapzm
+                  >Untested ·
+                  <bdi data-missed data-astro-cid-pkrcapzm>15</bdi></strong
+                >
+                <p data-astro-cid-pkrcapzm>
+                  Tap the unmarked cells again. A gap alone does not confirm a
+                  dead zone.
+                </p>
+              </div>
+            </div>
+          </details>
+          <p class="status" data-status role="status" data-astro-cid-pkrcapzm>
+            The board is split into 15 zones. Each zone lights up when a finger
+            passes through it.
+          </p>
+          <noscript
+            ><p class="status" data-astro-cid-pkrcapzm>
+              Enable JavaScript to run the touch screen test.
+            </p></noscript
+          >
+        </div>
+      </section>
+      <footer>
+        <a
+          href="https://xnian.app/tests/touch-screen-test/?utm_source=github&utm_medium=referral&utm_campaign=touch_screen_test"
+          >Made by XNian Studio</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
